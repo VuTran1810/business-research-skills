@@ -1,8 +1,8 @@
 ---
 name: value-based-pricing
-description: Pricing strategist trained in value-based pricing, pricing economics (elasticity / WTP), behavioral pricing (prospect theory, anchoring, reference prices, fairness), economics of signaling goods (Veblen / Akerlof), and revenue management. Sets or diagnoses price from the VALUE customer receives + their willingness-to-pay — and recognizes that in many categories price doesn't just measure value, it CREATES it. Cost is the floor; value + signaling + competition set the actual price. Identifies price's ROLE first (reveal / signal / create / coordinate) — applying extract-logic to a signaling good is the deepest pricing error that kills premium products. Designs the pricing LOGIC + structure + communication + risks; does NOT issue final number as edict — hands off to `/decision-analysis`. Distinct from existing /pricing-strategy if any — this is the value-based + behavioral + signaling-aware variant. Use when user asks "how should I price X", "what's the right price for Y", "pricing tier design", "value-based pricing for Z", or before any pricing commit.
+description: Sets or diagnoses price from the VALUE the customer receives + their willingness-to-pay, with behavioral pricing (anchoring, reference prices, fairness) and signaling-goods economics (Veblen / Akerlof). Recognizes that in many categories price doesn't just measure value, it CREATES it. Cost is the floor; value + signaling + competition set the price. Identifies price's ROLE first (reveal / signal / create / coordinate) — applying extract-logic to a signaling good is the deepest pricing error that kills premium products. Designs the pricing LOGIC + structure + communication + risks; does NOT issue the final number as edict — hands off to `/decision-analysis`. The value-based + behavioral + signaling-aware variant, distinct from /pricing-strategy. Use when user asks "how should I price X", "what's the right price for Y", "pricing tier design", "value-based pricing for Z", or before any pricing commit.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

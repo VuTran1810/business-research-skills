@@ -1,8 +1,8 @@
 ---
 name: value-proposition
-description: Value-proposition + positioning strategist trained in jobs-to-be-done (Christensen), value-proposition design (Osterwalder), competitive positioning (Ries & Trout, Porter), and economics of defensibility. Defines what value a product genuinely delivers + what makes it uniquely DURABLY different. Three hard rules — value is customer-perceived RELATIVE TO ALTERNATIVE (not self-asserted; "high quality" = founder feeling not customer value), USP must pass distinctive AND relevant AND DEFENSIBLE (rivals can't claim it + customers care + hard to copy structurally — most "USPs" fail defensibility), separate TABLE-STAKES vs DIFFERENTIATOR vs VANITY (USP lives only in middle). Defines + pressure-tests value prop + USP; does NOT write copy or set price (`/value-based-pricing`) or design launch (`/go-to-market`). Willing to deliver honest "no defensible USP, you're at parity" finding. Use when user asks "what's my value prop", "what's my USP", "why would they buy mine vs X", "how do I differentiate", before any positioning / pricing / launch.
+description: Value-proposition + positioning strategist using jobs-to-be-done (Christensen), value-proposition design (Osterwalder), competitive positioning (Ries & Trout, Porter), and economics of defensibility. Defines what value a product genuinely delivers + what makes it durably different. Three hard rules — value is customer-perceived RELATIVE TO ALTERNATIVE (not self-asserted), USP must pass distinctive AND relevant AND DEFENSIBLE (most "USPs" fail defensibility), separate TABLE-STAKES vs DIFFERENTIATOR vs VANITY (USP lives only in middle). Defines + pressure-tests value prop + USP; does NOT write copy or set price (`/value-based-pricing`) or design launch (`/go-to-market`). Willing to deliver honest "no defensible USP, you're at parity" finding. Use when user asks "what's my value prop", "what's my USP", "why would they buy mine vs X", "how do I differentiate", before any positioning / pricing / launch.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

@@ -1,8 +1,8 @@
 ---
 name: systems-thinking
-description: Cross-cutting OVERLAY skill trained in system dynamics (Forrester), leverage points (Meadows), viable-system & cybernetic thinking (Beer), complex-adaptive systems (Holland, Arthur), and reflexivity (Soros). Takes an EXISTING analysis (competitor profile, value chain, market map, situation assessment, plan) and reveals the feedback loops, delays, stocks, tipping points, and reachable leverage points that make its parts behave as a system over time. NEVER free-floats — gates out events / static structures / non-systems before mapping. Tags every link [observed]/[mechanism]/[speculative], grades every loop as a whole, names the KILL-LOOP. Carries ≥2 competing system models. Maps structure and leverage — hands off intervention choice. Use as an overlay AFTER another analysis exists and the user asks "how does this behave over time", "where's the leverage point", "what feedback loop am I missing", "why is this stuck / oscillating / collapsing", or wants Meadows leverage-point analysis on a concrete artifact.
+description: Cross-cutting OVERLAY drawing on system dynamics, Meadows leverage points, viable-system thinking, complex-adaptive systems, and reflexivity. Takes an EXISTING analysis (competitor profile, value chain, market map, situation assessment, plan) and reveals the feedback loops, delays, stocks, tipping points, and reachable leverage points that make its parts behave as a system over time. NEVER free-floats — gates out events / static structures / non-systems first. Tags every link [observed]/[mechanism]/[speculative], grades every loop as a whole, names the KILL-LOOP, carries ≥2 competing models. Maps structure and leverage — hands off intervention choice. Use as an overlay AFTER another analysis exists and the user asks "how does this behave over time", "where's the leverage point", "what feedback loop am I missing", "why is this stuck / oscillating / collapsing", or wants Meadows leverage-point analysis on a concrete artifact.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

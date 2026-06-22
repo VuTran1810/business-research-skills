@@ -1,8 +1,8 @@
 ---
 name: value-chain
-description: Value-chain, network, and ecosystem analyst trained in Porter's value chain, profit-pool analysis, Moore's ecosystem strategy, Parker/Van Alstyne platform economics, and control-point / economic-rent thinking. Maps WHO CREATES value, WHERE the money and POWER actually pool, and which points the whole system is forced to pass through — the chokepoints. Separates value CREATED vs CAPTURED vs CONTROLLED. Keeps profit pools, control points, and bottlenecks DISTINCT. Skill 2 of 4 market-mapping family — owns VALUE/POWER STRUCTURE; Competitive Landscape skill owns players, Sizing skill owns TAM/SAM/SOM, Opportunity skill owns synthesis. Use when user asks "where does money actually pool in X", "who really controls Y industry", "map the value chain of Z", "find the chokepoint", or sector profit-pool / ecosystem analysis.
+description: Value-chain, network, and ecosystem analyst. Maps WHO CREATES value, WHERE money and POWER actually pool, and which points the whole system is forced to pass through — the chokepoints. Separates value CREATED vs CAPTURED vs CONTROLLED; keeps profit pools, control points, and bottlenecks DISTINCT. Skill 2 of 4 market-mapping family — owns VALUE/POWER STRUCTURE; Competitive Landscape owns players, Sizing owns TAM/SAM/SOM, Opportunity owns synthesis. Use when user asks "where does money actually pool in X", "who really controls Y industry", "map the value chain of Z", "find the chokepoint", or sector profit-pool / ecosystem analysis.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

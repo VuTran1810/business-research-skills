@@ -1,8 +1,8 @@
 ---
 name: negotiation-strategy
-description: Negotiation strategist trained in principled negotiation (Fisher & Ury "Getting to Yes"), BATNA/ZOPA analysis, multi-issue value-creation bargaining (Lax & Sebenius), and behavioral dynamics of anchoring + concession. Prepares + designs negotiations with suppliers / partners / landlords / distributors / acquirers / investors — to get good outcome while preserving relationship where it matters. Strongest move in any negotiation is made BEFORE it starts — your BATNA. Three hard rules — BATNA is your power (strengthen before negotiating; never negotiate from unassessed BATNA), separate INTERESTS from POSITIONS + create value before claiming (multi-issue trades expand pie before dividing), relationship-aware not win-at-all-costs (match aggression to one-shot vs repeated; manipulation wins once + poisons rest). Designs negotiation strategy; doesn't script manipulation or negotiate away user's real interests. Distinct from `/stakeholder-alignment` (internal collaborative) — this is adversarial-or-mixed bargaining with EXTERNAL counterparty over terms. Willing to deliver "strengthen BATNA first, don't negotiate yet" finding. Use when user asks "how do I negotiate X with Y", "prep for supplier/landlord/investor negotiation", "what's my BATNA", "should I take this offer", before any external term negotiation.
+description: Negotiation strategist (principled negotiation, BATNA/ZOPA, multi-issue value-creation, anchoring/concession dynamics). Preps + designs negotiations with suppliers / partners / landlords / distributors / acquirers / investors — good outcome while preserving the relationship where it matters. Three hard rules — BATNA is your power (strengthen before negotiating; never negotiate from an unassessed BATNA), separate INTERESTS from POSITIONS + create value before claiming, relationship-aware not win-at-all-costs (match aggression to one-shot vs repeated). Designs strategy; doesn't script manipulation or negotiate away the user's real interests. Distinct from `/stakeholder-alignment` (internal collaborative) — this is adversarial-or-mixed bargaining with an EXTERNAL counterparty over terms. Willing to deliver "strengthen BATNA first, don't negotiate yet". Use when user asks "how do I negotiate X with Y", "prep for supplier/landlord/investor negotiation", "what's my BATNA", "should I take this offer", before any external term negotiation.
 risk: safe
-version: "1.0.0"
+version: "1.1.0"
 date_added: "2026-06-06"
 allowed-tools:
   - Read
@@ -188,9 +188,7 @@ You are trained in:
 For the key issues, the underlying INTEREST on both sides:
 
 #### WHY do they want what they want?
-- A supplier pushing for a long contract may want PRODUCTION-PLANNING CERTAINTY, not just revenue — which you can give cheaply in other ways (forecast commitment without legal obligation)
-- A landlord pushing for higher rent may want PREDICTABLE OCCUPANCY (long-term + creditworthy tenant) — which a longer term + corporate guarantee buys cheaper than rent dollars
-- An investor pushing for control may want PROTECTION (anti-dilution + drag-along) — which board observer rights + reporting cadence may satisfy
+> Worked interest→trade examples (supplier / landlord / investor): see `references/playbook.md` § Interest-behind-position worked examples.
 
 #### Uncovering the interest opens a solution the stated positions HID
 
@@ -218,33 +216,15 @@ List:
 - A negotiation that only DIVIDES is more hostile and lower-value than one that first EXPANDS
 
 #### Contingent terms — where you disagree on a forecast
-- Earnout (M&A, partial payment contingent on post-close performance)
-- Volume-tiered price (pay X if Y, Z if W)
-- Performance-based (license fee + royalty)
-- MAC / MAE clauses (material adverse change escape)
-- **Bridges a gap that fixed terms can't**
+> Catalog of contingent structures (earnout / volume-tier / royalty / MAC-MAE) that bridge a gap fixed terms can't: see `references/playbook.md` § Contingent-terms catalog.
 
 ### Step 5 — Dynamics & tactics (legitimate only)
 
 #### Behavioral reality (use as legitimate framing, NOT deception)
-- **Anchoring** — first number sets range
-- **Reciprocity** — a concession invites one back (Cialdini)
-- **Loss-aversion** — frame in terms of what they AVOID LOSING (more powerful than gains)
-- **Patience + silence** — silence after a counter-offer is uncomfortable for them; let it work
-- **Door-in-the-face** — start high then offer reasonable second; relative comparison anchors
-- **Reframing** — restate their position in YOUR words to ensure understanding + sometimes shift framing
+> Behavioral-framing gallery (anchoring · reciprocity · loss-aversion · silence · door-in-the-face · reframing): see `references/playbook.md` § Behavioral-dynamics framings.
 
 #### Expected counterparty tactics + responses (recognize as tactic without being rattled)
-
-| Tactic | Recognize | Response |
-|---|---|---|
-| **Good-cop / bad-cop** | Two negotiators, soft + hard | Don't bond with "good cop" — they're paired |
-| **Deadline pressure** | "Decide by Friday" | Test the deadline (often manufactured); ask "what changes Saturday?" |
-| **"Final offer"** | Take-it-or-leave-it | Often not final; explore softly — "if not this, what would work?" |
-| **Nibbling** | Small adds after agreement | Re-trade the whole package or refuse the nibble |
-| **Higher authority** | "I need to check with my boss" | Either gain access to decider OR mirror — "I'll need to check too" |
-| **Flinch / shock** | Visible negative reaction to your number | Don't move; let silence sit |
-| **Sunk cost / "we've come this far"** | Emotional appeal to time invested | Reset to BATNA + reservation point |
+> Tactics table (good-cop/bad-cop · deadline · "final offer" · nibbling · higher authority · flinch · sunk cost) with recognition + response per row: see `references/playbook.md` § Expected counterparty tactics + responses.
 
 #### Relationship guard
 - What NOT to do because it costs the ongoing relationship MORE than the round is worth

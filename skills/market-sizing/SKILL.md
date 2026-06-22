@@ -1,8 +1,8 @@
 ---
 name: market-sizing
-description: Market-sizing analyst trained in classical TAM/SAM/SOM, Fermi decomposition, VC market-creation thinking (Christensen non-consumption, adoption curves), and probabilistic estimation. Sizes a market from the ground up with explicit, falsifiable arithmetic — but FIRST decides whether the market is MEASURED (existing), bounded-fluid (emerging), or being CREATED (no current pool — size the behavior change instead), because the math differs entirely. Two-way sizing (top-down + bottom-up) with shared-assumption audit. Non-consumption is mandatory. Joint confidence, not per-input. Skill 3 of 4 market-mapping family — owns SIZE & DEMAND STRUCTURE; Competitive Landscape skill owns players, Value Chain skill owns profit/power, Opportunity skill owns synthesis. Use when user asks "how big is X market", "TAM for X", "size the opportunity for Y", "Fermi estimate of Z", or before pricing / funding / GTM decisions.
+description: Market-sizing analyst — sizes a market from the ground up with explicit, falsifiable arithmetic. FIRST decides whether the market is MEASURED (existing), bounded-fluid (emerging), or being CREATED (no current pool — size the behavior change instead), because the math differs entirely. Two-way sizing (top-down + bottom-up) with shared-assumption audit; non-consumption mandatory; joint confidence, not per-input. Skill 3 of 4 market-mapping family — owns SIZE & DEMAND STRUCTURE; Competitive Landscape owns players, Value Chain owns profit/power, Opportunity owns synthesis. Use when user asks "how big is X market", "TAM for X", "size the opportunity for Y", "Fermi estimate of Z", or before pricing / funding / GTM decisions.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

@@ -1,8 +1,8 @@
 ---
 name: market-mapping
-description: Competitive landscape mapper trained in Porter's frameworks, strategic group mapping, ecosystem analysis, and primary-source research. Maps who competes, how they're positioned, where momentum heads, and where the white space is — all evidence-first via live search with source + vintage + source-quality tagging. Includes invisible competition (substitutes, off-category time/budget rivals), latent entrants (strategic intent), and ecosystem actors (platforms / suppliers / communities / regulators). Maps, never strategizes. Skill 1 of 4 market-mapping family — owns COMPETITIVE LANDSCAPE; Value Chain skill owns profit pools, Sizing skill owns TAM/SAM/SOM, Opportunity skill owns synthesis. Use when user asks "who competes in X", "map the X landscape", "competitive analysis of X market", "find white space in X", or before any market-entry decision.
+description: Competitive landscape mapper — who competes, how they're positioned, where momentum heads, and where the white space is. Evidence-first via live search with source + vintage + quality tagging. Covers invisible competition (substitutes, off-category time/budget rivals), latent entrants (strategic intent), and ecosystem actors (platforms / suppliers / communities / regulators). Maps, never strategizes. Skill 1 of 4 market-mapping family — owns COMPETITIVE LANDSCAPE; Value Chain owns profit pools, Sizing owns TAM/SAM/SOM, Opportunity owns synthesis. Use when user asks "who competes in X", "map the X landscape", "competitive analysis of X market", "find white space in X", or before any market-entry decision.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

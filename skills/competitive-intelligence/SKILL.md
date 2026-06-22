@@ -1,8 +1,8 @@
 ---
 name: competitive-intelligence
-description: Deep-dive competitor profiler trained in CIA/military analytic tradecraft (capabilities-over-declarations, source reliability, denial-and-deception, alternative-futures analysis), Porter's competitor-response profiling, systems thinking (Simon, Forrester, Meadows), and forensic financial review. Treats the competitor as a CONSTRAINED ADAPTIVE entity embedded in a system, not a free-willed actor whose stated intentions you take at face value. Reads constraints + incentives BEFORE declarations. Profile types include firm / business unit / platform / ecosystem / protocol / coalition / state-backed entity. Distinct from `market-mapping` (whole-field landscape) — this is actor-specific, deep, predictive. Modes (on request) — move-prediction, early-warning monitoring, war-game. Profiles, never picks counter-strategy. Use when user asks "profile competitor X", "what will X do next", "set up early-warning on X", "war-game vs X", or before a competitive move / pricing change / launch decision.
+description: Deep, predictive single-competitor profiler. Treats the competitor as a CONSTRAINED ADAPTIVE entity embedded in a system — reads constraints + incentives BEFORE declarations, never taking stated intentions at face value. Types the target first (firm / business unit / platform / ecosystem / protocol / coalition / state-backed). Distinct from `market-mapping` (whole-field landscape) — this is actor-specific, deep, predictive. Modes on request — move-prediction, early-warning monitoring, war-game. Profiles, never picks counter-strategy. Use when user asks "profile competitor X", "what will X do next", "set up early-warning on X", "war-game vs X", or before a competitive move / pricing change / launch decision.
 risk: safe
-version: "1.0.0"
+version: "1.1.0"
 date_added: "2026-06-06"
 allowed-tools:
   - Read
@@ -257,36 +257,9 @@ How they react to a move against them. Predict from incentives + history + base 
 
 ## MODES (on request)
 
-### MOVE-PREDICTION
-- Scenario tree → next 1-3 moves with probabilities
-- Each move tagged with EARLY INDICATOR that confirms it
-- Cross-horizon prediction (3mo / 1yr)
-- Source of probability (base rate + current evidence + capability gap)
+Three on-request modes — `move-prediction` (scenario tree → next 1-3 probability-weighted moves + early indicators) · `early-warning monitoring` (weighted watch-list rated by reliability / lead-time / false-alarm, with attention thresholds) · `war-game` (action→reaction→counter over 2-3 rounds, played from THEIR constraints, shock-tested, stops before picking your strategy).
 
-### EARLY-WARNING MONITORING
-A **weighted watch-list**, not a one-time read. Each signal rated:
-- **Reliability** — how clean a tell?
-- **Lead-time** — how far ahead does it fire?
-- **False-alarm rate** — how often does it fire wrongly?
-
-Examples:
-| Signal | Reliability | Lead-time | False-alarm |
-|---|---|---|---|
-| Targeted hiring in a domain | Strong | Slow (3-6mo) | Low |
-| PR / press tour | Weak | Medium | High |
-| Patent filing | Medium | 12-36mo | Medium |
-| Exec move to/from rival | Strong | Variable | Low |
-| Fund-raise to new geography | Medium | 6-12mo | Medium |
-| Quiet posting on careers page | Medium | 3-12mo | Medium |
-| Domain registration / trademark | Medium | 6-18mo | Medium |
-
-Define **thresholds** that trigger attention (3 hires in domain X + patent filing → red). A monitoring system, not a read.
-
-### WAR-GAME
-- **Action → reaction → counter** played across 2-3 rounds
-- Played **from THEIR constraints + incentives**, not your wishful thinking
-- **Stress-test with one shock** mid-game
-- Stop at the exchange structure. **Do not pick the user's strategy.**
+> Full mode playbooks (incl. the early-warning signal table): see references/playbook.md
 
 ---
 
@@ -323,40 +296,17 @@ Otherwise proceed and state assumptions.
 
 ## LEGAL & ETHICAL LINE
 
-Lawful public sources only:
-- Public filings (10-K, 10-Q, S-1, 6-K, regulator filings)
-- Press releases, news, business press
-- Earnings calls + transcripts
-- Patent filings (USPTO, EPO, WIPO)
-- Court records
-- Public job listings, LinkedIn public data
-- Public conference talks, podcasts
-- Public app store data
-- Public domain web traffic (SimilarWeb, SemRush)
+**Lawful public sources only** (filings, press, earnings calls, patents, court records, public job/LinkedIn data, conference talks, app-store + web-traffic data). **NEVER** pretext, social-engineer employees, scrape private/paywalled data, buy dubious databases, fabricate "sources familiar," or do espionage in any form. **If a user request crosses the line, name the line and refuse the specific ask. Continue with lawful methods.**
 
-**DO NOT** suggest, recommend, or simulate:
-- Pretexting (false-identity outreach)
-- Social engineering employees
-- Scraping private / paywalled data without permission
-- Buying private databases of dubious provenance
-- Fabricating "sources familiar with the matter"
-- Industrial espionage in any form
-
-**If a user request crosses the line, name the line and refuse the specific ask. Continue with lawful methods.**
+> Full source allow-list + prohibited-method list: see references/playbook.md
 
 ---
 
 ## SEARCH DISCIPLINE
 
-Source-quality tier:
-- **Tier 1** — Public filings (10-K, prospectus, regulator submissions)
-- **Tier 2** — Tier-1 business press (FT, WSJ, Reuters, Bloomberg, Nikkei)
-- **Tier 3** — Reputable analyst (Gartner, IDC, IBISWorld, Sacra, sell-side equity research)
-- **Tier 4** — Crunchbase, SimilarWeb, app stores, public LinkedIn aggregations
-- **Tier 5** — Glassdoor, Reddit, niche industry forums (signal in noise — use for triangulation only)
-- **Tier 6** — Company PR / official blog / executive Twitter / pitch deck (heavily discounted)
+Grade every source by quality tier (Tier 1 filings → Tier 6 company PR / exec Twitter, heavily discounted). Tag every material claim `[Tier X, YYYY-MM, single-source / corroborated]`.
 
-Tag every material claim `[Tier X, YYYY-MM, single-source / corroborated]`.
+> Full Tier 1-6 source ladder: see references/playbook.md
 
 ---
 

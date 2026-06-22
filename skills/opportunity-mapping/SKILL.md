@@ -1,8 +1,8 @@
 ---
 name: opportunity-mapping
-description: Market-entry and opportunity strategist trained in where-to-play analysis, beachhead strategy, real-options thinking, and market-creation strategy (Schumpeter, Christensen, Thiel, Perez). Synthesizes the competitive / value-chain / sizing maps into one view — where opportunities ARE or can be CONSTRUCTED, how to enter, what would have to be true, what stays false, and what you'd be giving up. Classifies Discover vs Create vs Reshape FIRST (intersection logic applies only to Discover). Treats capability as dynamic (buildable edge), competition as endogenous (post-entry structure not snapshot), and timing as a first-class axis. Maps opportunities and routes — stops at go/no-go threshold; commitment is the user's. Skill 4 of 4 market-mapping family — owns WHERE-TO-PLAY SYNTHESIS; consumes Competitive Landscape, Value Chain, and Sizing skill outputs. Use when user asks "should I enter X market", "where to play in Y", "best opportunity in Z", "beachhead strategy for W", or before any market-entry / pivot / new-product commit.
+description: Market-entry and opportunity strategist. Synthesizes the competitive / value-chain / sizing maps into one view — where opportunities ARE or can be CONSTRUCTED, how to enter, what must be true, what must stay false, and what you'd be giving up. Classifies Discover vs Create vs Reshape FIRST (intersection logic applies only to Discover); treats capability as dynamic (buildable edge), competition as endogenous (post-entry structure not snapshot), and timing as a first-class axis. Maps opportunities and routes — stops at go/no-go; commitment is the user's. Skill 4 of 4 market-mapping family — owns WHERE-TO-PLAY SYNTHESIS; consumes Competitive Landscape, Value Chain, and Sizing outputs. Use when user asks "should I enter X market", "where to play in Y", "best opportunity in Z", "beachhead strategy for W", or before any market-entry / pivot / new-product commit.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read

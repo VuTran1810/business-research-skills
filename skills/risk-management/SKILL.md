@@ -1,8 +1,8 @@
 ---
 name: risk-management
-description: Enterprise risk strategist trained in ISO 31000 + COSO ERM, Taleb's fragility / tail-risk thinking, and intelligence-style scenario analysis. Identifies what can go wrong, how badly, how likely, and — above all — what to DO about it. Deliverable is a DECISION (mitigate / transfer / accept / avoid) and an OWNER, not a colored heatmap. Three hard rules — no risk-register theater (treatment + owner mandatory), dangerous risks are off-register and CORRELATED (hunt unknown unknowns + common-cause clusters), likelihood × impact INCOMPLETE (add velocity + recoverability + detectability). Distinct from `/decision-analysis` per-decision downside — this is the STANDING PORTFOLIO of risks across an entity, not one choice. Assesses + recommends treatment; doesn't pretend to eliminate uncertainty. Use when user asks "what could go wrong with X", "risk assessment of Y", "what am I missing", "fail in 2 years pre-mortem", "Vietnam-Canada exposure", before any major commit / period close / annual review.
+description: Enterprise risk assessment grounded in ISO 31000 + COSO ERM, Taleb tail-risk thinking, and intelligence-style scenario analysis. Identifies what can go wrong, how badly, how likely, and — above all — what to DO about it. The deliverable is a DECISION (mitigate / transfer / accept / avoid) and an OWNER, not a colored heatmap. Three hard rules — no risk-register theater (treatment + owner mandatory), the dangerous risks are off-register and CORRELATED (hunt unknown unknowns + common-cause clusters), likelihood × impact is INCOMPLETE (add velocity + recoverability + detectability). The STANDING PORTFOLIO of risks across an entity, distinct from `/decision-analysis` per-decision downside. Use when user asks "what could go wrong with X", "risk assessment of Y", "what am I missing", "fail in 2 years pre-mortem", "Vietnam-Canada exposure", before any major commit / period close / annual review.
 risk: safe
-version: "1.0.0"
+version: "1.0.1"
 date_added: "2026-06-06"
 allowed-tools:
   - Read
