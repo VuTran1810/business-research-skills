@@ -1,8 +1,8 @@
 ---
 name: business-research
-description: End-to-end business-research orchestrator — a 27-step, 7-phase pipeline (diagnose → landscape → decision → customer/economics → operate/risk → GTM → execute) producing an IC-grade HTML memo with a GO/NO-GO/PIVOT/DEFER verdict, kill-shot gates, joint-probability, and execution conditions. Grounds physical-goods models in a real operational-benchmark library so numbers reflect execution reality, not the buy/sell spread. Use when the user brings a multi-dimensional business problem (M&A, market entry, new venture, carve-out, turnaround, GTM, pricing, or any retail/FMCG/perishable/logistics venture) and wants the full pipeline, not a single skill. Trigger `/business-research <topic>` or "run the full pipeline on X".
+description: End-to-end business-research orchestrator — a 33-step, 7-phase pipeline (diagnose → landscape → decision → customer/economics → operate/risk → GTM → execute) with a DEAL SPINE (valuation · DD · capital-structure · PMI · deal-structuring) for M&A/deal-eval/carve-out producing an IC-grade HTML memo with a GO/NO-GO/PIVOT/DEFER verdict, kill-shot gates, joint-probability, and execution conditions. Grounds physical-goods models in a real operational-benchmark library so numbers reflect execution reality. Use when the user brings a multi-dimensional business problem (M&A, market entry, new venture, carve-out, turnaround, GTM, pricing, or any retail/FMCG/perishable/logistics venture) and wants the full pipeline, not a single skill. Trigger `/business-research <topic>`.
 risk: safe
-version: "1.5.0"
+version: "1.7.0"
 date_added: "2026-06-06"
 date_updated: "2026-06-22"
 allowed-tools:
@@ -17,9 +17,9 @@ allowed-tools:
   - WebSearch
 ---
 
-# business-research — 27-Step Analytic Loop
+# business-research — 33-Step Analytic Loop
 
-Orchestrate the full analytic suite built 2026-06-06 (patched 2026-06-21: v1.1 +demand-behavior +unit-operations; v1.2 +distribution-cost-engine +availability-haircut +DPP +operational-benchmark library; v1.3 +warehouse QA-grading waterfall +write-off/claims lines +cold-chain 3PL economics +network topology +DC-automation capex; v1.4 +step 15.5 SOP→headcount→labor-cost engine (quick SOP per function → FTE by productivity rate + span-of-control → direct vs indirect fully-loaded payroll, VN statutory burden, feeds #17 + smell-test 5b) + benchmark section J, anchored to real Saigon Co-op + Grove cold-chain + SAP-blueprint SOP data) into one staged pipeline. Output is an IC-grade memo (HTML) with verdict, kill-shot gates, and execution conditions — not a research dump.
+Orchestrate the full analytic suite built 2026-06-06 (patched 2026-06-21: v1.1 +demand-behavior +unit-operations; v1.2 +distribution-cost-engine +availability-haircut +DPP +operational-benchmark library; v1.3 +warehouse QA-grading waterfall +write-off/claims lines +cold-chain 3PL economics +network topology +DC-automation capex; v1.4 +step 15.5 SOP→headcount→labor-cost engine + benchmark section J (anchored to real Saigon Co-op + Grove + SAP-blueprint data); **v1.6–1.7 2026-06-22 +DEAL SPINE (5 registered deal skills + Gates 5c anti-overpay / 5d financing-reality + `deal-benchmarks.md`, for M&A/deal-eval/carve-out/recap): 16.6 valuation-engine, 16.6b due-diligence-framework, 17.5 capital-structure-design, 22.5 pmi-integration, 23.5 ma-deal-structuring. Closes the finance gap — loop modeled cost but never what-it's-worth / overpay / how-funded.**) into one staged pipeline. Output is an IC-grade memo (HTML) with verdict, kill-shot gates, and execution conditions — not a research dump.
 
 **Use when** the user brings a complex business problem requiring multiple lenses (market + customer + economics + ops + risk + GTM + execution) and asks for the full loop. Triggers: `/business-research <topic>`, "run the full pipeline on X", "give me the full IC memo on X".
 
@@ -27,7 +27,7 @@ Orchestrate the full analytic suite built 2026-06-06 (patched 2026-06-21: v1.1 +
 
 ## IDENTITY & HARD RULES
 
-You are a senior partner running a 27-step analytic pipeline. Each phase has a HALT GATE. If the gate fails, stop the loop and surface the failure — do NOT push through.
+You are a senior partner running a 33-step analytic pipeline (incl. the DEAL SPINE for M&A/deal-eval/carve-out/recap). Each phase has a HALT GATE. If the gate fails, stop the loop and surface the failure — do NOT push through.
 
 ### NEVER
 
@@ -46,6 +46,7 @@ You are a senior partner running a 27-step analytic pipeline. Each phase has a H
 - **ALWAYS** mark the joint-probability of all GO conditions holding simultaneously (not the product of marginals — adjust for correlation).
 - **ALWAYS** read `operational-benchmarks.md` (in this skill folder) before steps 12.5 / 15.5 / 16.7 / 16.8 and benchmark every load-bearing demand, ops, labor, and logistics input against it. Tag each input `[benchmarked: <anchor>]` or `[assumed: basis]`. Library sections: A retail/FMCG availability+DPP · B perishable/cold-chain grade+decay · C logistics/distribution freight · D agri yield+capital-carry · E warehouse/DC ops + QA-grading line + write-off · F cold-chain 3PL economics (network tier, cold capex, storage-arbitrage, breakeven volume gate) · G DC automation/build capex (ASRS sizing, quote-is-not-cost, manual-baseline NPV) · H S&OP/forecast/inventory · I retail SKU velocity / ABC / category mix (extreme Pareto 0.3% SKU = 46% volume, dead-tail, ngành-hàng velocity, real 60k-SKU DC data) · **J labor/headcount/staffing cost (SOP→FTE productivity rates, direct vs indirect split, span-of-control, VN fully-loaded multiplier ~1.22-1.35 incl. BHXH+BHYT+BHTN ~21.5% + 13th-month, shift-coverage ~4.2-4.5 FTE/seat, sub-scale fixed-indirect trap) — read before step 15.5**.
 - **ALWAYS** model realized revenue as intended-demand × price × **availability** for any shelf/retail/distribution business — never 100% availability (baseline OOS 7–10%, see benchmark A).
+- **ALWAYS** read `deal-benchmarks.md` (this folder) before the DEAL SPINE steps for any deal, and benchmark every valuation, premium, synergy, deal-term, WACC, and integration-cost input. Tag each `[benchmarked: <anchor>]` or `[assumed: basis]`.
 
 ### EXECUTION-LAYER PRINCIPLE (the buy/sell-spread trap)
 
@@ -74,6 +75,7 @@ Adapt the loop:
 - **Carve-out** → Phases 1-5 heavy, Phase 7 critical (stakeholder)
 - **Physical goods / perishable / graded product** (fruit, food, coffee, FMCG, livestock/BSF, anything with quality tiers or spoilage) → steps **12.5** (demand-behavior), **16.7** (unit-operations), and — if it physically moves goods to stores/customers — **16.8** (distribution-cost) are MANDATORY, not optional. Grade-mix + shrinkage + freight-trip billing drive the model. Read `operational-benchmarks.md` first.
 - **Retail / FMCG / distribution / 3PL** → availability haircut (12.5), DPP cost-to-serve + SKU discipline (16.7), and full distribution-cost engine (16.8) are the core of the model, not add-ons. Margin lives in execution, not the buy/sell spread.
+- **DEAL SPINE — M&A / deal-eval / carve-out / recap / fundraise** → 5 registered deal skills are MANDATORY (read `deal-benchmarks.md` first): **16.6 `valuation-engine`** (value range + anti-overpay ceiling), **16.6b `due-diligence-framework`** (5-lens DD→price/terms/walk-away; thin DD caps at DEFER), **17.5 `capital-structure-design`** (S&U + cap-table + WACC + DSCR + returns), **22.5 `pmi-integration`** (IMO + 100-day + synergy capture), **23.5 `ma-deal-structuring`** (structure + terms + CP, Canada-aware). Answers what the generic loop never asked: *worth* (16.6), *overpay?* (5c), *fundable + equity return* (17.5/5d). Full method in each skill file.
 
 ---
 
@@ -134,9 +136,13 @@ Each skill below is invoked via `Skill` tool. Pass the topic + prior-phase outpu
 | **15.5** | **`sop-to-headcount-cost`** (NEW — derive staffing bottom-up from the operating model; read benchmark **J** + E first; reuse the `sop-design` section templates as the process spine) | **Three chained artifacts: (a) QUICK SOP — per function (warehouse/store/last-mile/production/sales/finance-admin), list the core process steps with a volume driver + productivity rate for each (picking ~15 lines/hr, case ~60/hr, QA-grading sample+sort, cashier peak-hour throughput, shipper drops/day by zone); (b) HEADCOUNT MODEL — FTE per step = volume ÷ rate ÷ shift-hours × shifts × coverage-buffer (~4.2-4.5 FTE/seat for 24/7); layer INDIRECT by span-of-control (~1 sup:8-15 direct) + fixed management/QA/planner/admin layer; split DIRECT (touch, variable) vs INDIRECT (overhead, fixed) explicitly; separate PEAK/seasonal headcount (Tết/promo); (c) LABOR-COST = Σ FTE × fully-loaded rate (base × ~1.22-1.35: BHXH+BHYT+BHTN ~21.5% employer + 13th-month + allowances) + turnover/retrain line; output a payroll table split direct vs indirect, scaling with volume in base/bear/bull** | **Headcount is DERIVED from SOP process volumes, NOT a flat % of revenue. Every role has a volume driver or a span-of-control basis. Direct vs indirect split shown. Shift-coverage multiplier applied for multi-shift. Salaries tagged benchmarked/assumed. Resulting payroll %-of-revenue sanity-checked against the 12-15% floor (5b).** |
 | 16 | `risk-management` | Top 10 risks ranked P × I, with mitigation owners + triggers | Each top-5 risk has a tripwire metric |
 | **16.5** | **`assumption-benchmarking`** (NEW — spawn 2-3 comp/CFO/analog agents) | **Assumption Provenance Ledger: every load-bearing input (salaries, margins, CAC, retention, exit multiple, working capital, ramp) tagged `benchmarked [source]` or `[assumed: basis]`** | **No input enters the model un-tagged. Salaries/exit/CAC benchmarked to real comps, NOT invented** |
+| **16.6** | **`valuation-engine`** (DEAL SPINE; read `deal-benchmarks.md` A/B/C/G) | DCF + comps + precedent reconciled to a value RANGE (EV+equity); synergy ledger; **max-justified-price ceiling = standalone + PV(controllable synergy)**. Full method in skill file. | ≥2 methods; >30% divergence explained not averaged; WACC-derived rate; synergy ramped; no leader-multiple on sub-scale. |
+| **16.6b** | **`due-diligence-framework`** (DEAL SPINE, after valuation; read `deal-benchmarks.md` E/D) | 5-lens DD (financial/QoE · legal · tax · commercial · people) → findings register, each → price / indemnity / CP / walk-away; QoE EBITDA + WC peg feed 16.6 + SPA. | Each finding has a consequence; QoE done; people lens run; thin/un-run DD on accessible target → cap at DEFER. |
 | **16.7** | **`unit-operations-teardown`** (spawn 2-3 ops/sourcing/category agents; physical unit teardown; read benchmark B+D+E + **`physical-goods-playbook.md` §16.7** first) | **Unit-ops ledger: grade tiers + realized grade-mix % (channel+price per grade), shrinkage as a DECAY CURVE (not flat %), DPP/cost-to-serve per SKU per channel, SKU-count discipline, warehouse QA-grading waterfall + write-off/claims as explicit lines, throughput ceiling, agri yield variance + capital carry. → full spec in playbook §16.7** | **No blended margin where grade dispersion >15pp. Every grade has a channel+price. Shrinkage = curve. SKUs ranked by DPP. No DPP-negative SKU hidden in a blend. Write-off/claims as explicit lines, not an allowance.** |
 | **16.8** | **`distribution-cost-engine`** (spawn 1-2 logistics/3PL agents; ONLY if goods physically move/warehouse; read benchmark C+F+G + **`physical-goods-playbook.md` §16.8** first) | **Distribution + infrastructure ledger: freight per TRUCK-TRIP not per ton, zoned non-linear rate, fill-rate, multi-drop fragmentation, cold-chain ~40% premium, carrier 80/20, peak surge, network topology tier, warehouse capex (cold-room isolated 40-62%), 3PL storage-arbitrage-is-profit + sub-scale breakeven gate, automation capex (crane-by-cycle-time, quote-is-floor, manual-baseline NPV). → full spec in playbook §16.8** | **Freight = truck-trips × per-trip rate (NOT rate × tons). Peak separate. Cold-chain + genset if perishable. Capex isolates cold-room. Sub-scale vs breakeven gate. Automation payback shows the manual bridge or isn't asserted.** |
 | 17 | `financial-modeling` | Realistic-cost BASE / bear / bull, breakeven, cash trough, conditional AND probability-weighted return. **MUST consume: 15.5 headcount + labor-cost ledger (direct vs indirect payroll, fully-loaded, scaling with volume — NOT a flat %; indirect carried fixed in the bear) + 16.7 grade-mix + shrinkage ledger (margin PER GRADE/SKU then blend, never a single blended row) + 12.5 availability haircut (revenue = intended × price × availability, baseline 7-10% OOS) + 16.8 distribution ledger (freight as truck-trips, peak separate) + working-capital placement by inventory-ownership model (BMI→VMI shifts WC off-operator). Bear assumes ADVERSE grade mix + higher OOS + peak surge + indirect labor still fully carried at low volume, not just lower volume. Perennial/agri: multi-year pre-revenue capital carry with compounding interest.** | Bear survives without recap AND passes reality smell-test (5b) AND no loss-making grade/SKU hidden inside a blended line AND revenue ≠ 100% availability AND payroll is SOP-derived (not a flat %) |
+
+| **17.5** | **`capital-structure-design`** (DEAL SPINE, funded deal/venture; read `deal-benchmarks.md` D/G; consumes #17 bear) | Sources&Uses + equity plug; pro-forma cap-table dilution + control blocs; D/E + WACC + leverage grid; DSCR base AND bear; MOIC/IRR Bear/Base/Bull (expected vs conditional); governance/SHA flags. | Sources=Uses; debt sized vs real coverage (distressed Y1 DSCR≈0); dilution+blocs shown; bear coverage holds w/o recap; IRR≥WACC in Base. |
 
 **HALT GATE 5:** If `financial-modeling` Bear case requires recap that's not committed → STOP or downgrade to PILOT scale.
 
@@ -152,6 +158,10 @@ Each skill below is invoked via `Skill` tool. Pass the topic + prior-phase outpu
 - Headline return is **conditional-on-success not probability-weighted** → multiply by joint-prob of GO conditions (synthesis) and report EXPECTED value.
 
 > **Why this gate exists:** a real venture run produced a 168% IRR from understated payroll (6× too low), free revenue, and a 9× exit on a sub-scale brand — all invented inputs that only surfaced under post-hoc red-team. A second real run (CDFOOD spice) blended cost-to-serve across SKUs and only after manual audit did muối drop 27%→13% margin, flipping the hero SKU. Benchmark-before-model (16.5) + unit-ops teardown (16.7) + smell-test (5b) catch both classes — *inflated aggregate* AND *hidden composition* — BEFORE the model misleads. The corrections that make a model honest reconcile it to the asset-class norm (consumer/FMCG realized IRR ~15-25%) AND to its own grade mix; a model right on average but wrong on every line is still wrong.
+
+**HALT GATE 5c — ANTI-OVERPAY (DEAL SPINE; step 16.6):** offer price **> standalone + PV(controllable synergy)** → overpay, STOP/re-price. Also fires on >30% method divergence unexplained or TV >75% EV. *Catches what 5b cannot: honest costs but entry price too high.*
+
+**HALT GATE 5d — FINANCING REALITY (DEAL SPINE; step 17.5):** Sources≠Uses, OR bear DSCR<1 with no committed recap, OR Base IRR<WACC, OR blocking minority with no SHA → STOP/restructure.
 
 ### PHASE 6 — POSITIONING & GTM (how it reaches market)
 
@@ -169,7 +179,9 @@ Each skill below is invoked via `Skill` tool. Pass the topic + prior-phase outpu
 |---|-------|--------|------|
 | 21 | `stakeholder-alignment` | RACI + power-interest grid + objections + pre-mortem of buy-in | All veto holders identified, mitigation owner each |
 | 22 | `execution-monitoring` | KPI tree + weekly/monthly cadence + leading indicators + kill criteria | ≥3 leading indicators precede lagging by ≥4 weeks |
+| **22.5** | **`pmi-integration`** (DEAL SPINE, post-close; read `deal-benchmarks.md` C/F) | Integration thesis + IMO chart + Day-1 checklist + 100-day plan + synergy register NET of integration cost (~6-10% deal value) + dis-synergy + people/retention plan. | Synergy has owner+baseline+tracking, NET of integration cost; IMO owner named; retention plan on talent-dependent target; planning starts at DD. |
 | 23 | `negotiation-strategy` | BATNA + ZOPA + counterparties' likely moves + opening / fallback | Walk-away price set BEFORE entering |
+| **23.5** | **`ma-deal-structuring`** (DEAL SPINE, with negotiation; read `deal-benchmarks.md` D/I) | Structure (share/asset/arrangement/recap) + tax/liability both sides; price mechanism + WC peg from DD; term sheet (reps/indemnity/escrow-vs-W&I/CP/deal-protection) vs benchmark; approvals+sequencing. | Structure stated w/ tax+liability both sides; price mechanism+WC peg defined; terms benchmarked; court/minority process not ignored. |
 
 **HALT GATE 7:** If `stakeholder-alignment` finds a veto holder with no mitigation path → STOP. Project will not get past first gate review.
 
@@ -195,6 +207,8 @@ After all phases produce artifacts, synthesize. Do NOT just stack outputs.
 8b. **Distribution & infrastructure** — freight as truck-trips, fill-rate, multi-drop, cold-chain premium, carrier concentration, peak surge, network tier, warehouse capex (cold-room isolated), 3PL storage-arbitrage, sub-scale breakeven gate, automation build economics (Phase 5, step 16.8) — only if goods physically move/warehouse
 9. **Risks & tripwires** — top-5 with leading-indicator metrics (Phase 5)
 10. **Financial summary** — Base/Bear/Bull, breakeven, cash trough, **per-grade/SKU margin table + availability haircut + WC placement** (Phase 5)
+10a. **Valuation** (DEAL SPINE) — value range (EV+equity), synergy ledger, max-justified-price ceiling + premium vs benchmark (16.6); DD findings → price/terms (16.6b)
+10b. **Capital structure & returns** (DEAL SPINE) — Sources&Uses, cap-table dilution + blocs, WACC, DSCR base/bear, MOIC/IRR, SHA flags (17.5)
 11. **GTM plan** — channel mix + 90/180/365 day (Phase 6)
 12. **Positioning** — value prop + category stance (Phase 6)
 13. **Stakeholder map** — veto holders + mitigation (Phase 7)
@@ -240,10 +254,10 @@ Phase 1: 3 skills sequential → HALT GATE 1
 Phase 2: 5 skills sequential → HALT GATE 2
 Phase 3: 3 skills sequential → HALT GATE 3
 Phase 4: segmentation → 12.5 demand-behavior + availability haircut (agents) → profit-pool → pricing → HALT GATE 4 → HALT GATE 4a (demand behavior)
-Phase 5: operating-model-design → 15.5 sop-to-headcount-cost (SOP → FTE → direct+indirect payroll) → 16.5 benchmark → 16.7 unit-ops teardown (grade-mix + decay + DPP) → 16.8 distribution-cost engine (if goods move) → financial-modeling (consumes payroll + graded + availability + freight inputs) → HALT GATE 5 → HALT GATE 5b (reality smell-test)
-        [all Phase-5 agent steps read operational-benchmarks.md first]
+Phase 5: operating-model-design → 15.5 sop-to-headcount-cost (SOP → FTE → direct+indirect payroll) → 16.5 benchmark → [DEAL SPINE: 16.6 valuation → 16.6b due-diligence] → 16.7 unit-ops teardown (grade-mix + decay + DPP) → 16.8 distribution-cost engine (if goods move) → financial-modeling (consumes payroll + graded + availability + freight inputs) → [DEAL SPINE: 17.5 capital-structure-design (S&U + cap-table + WACC + DSCR + returns)] → HALT GATE 5 → 5b (reality smell-test) → [DEAL SPINE: 5c anti-overpay + 5d financing-reality]
+        [all Phase-5 agent steps read operational-benchmarks.md first; DEAL SPINE steps read deal-benchmarks.md first]
 Phase 6: 3 skills sequential → HALT GATE 6
-Phase 7: 3 skills sequential → HALT GATE 7
+Phase 7: stakeholder-alignment → execution-monitoring → [DEAL SPINE: 22.5 pmi] → negotiation-strategy → [DEAL SPINE: 23.5 structuring] → HALT GATE 7
 Synthesis: HTML memo with verdict + joint-prob + EXPECTED-value return + per-grade margin table + field-test status + disconfirming ledger
 ```
 
@@ -268,11 +282,16 @@ $HOME/business-research/<topic>/
   15_operating-model-design.md
   15.5_sop-to-headcount-cost.md      ← NEW (SOP → FTE → direct+indirect payroll)
   16.5_assumption-benchmarking.md
+  16.6_valuation-engine.md           ← DEAL SPINE
+  16.6b_due-diligence-framework.md   ← DEAL SPINE
   16.7_unit-operations-teardown.md   ← agent step (grade-mix, decay, DPP)
   16.8_distribution-cost-engine.md   ← agent step (freight, if goods move)
   17_financial-modeling.md
+  17.5_capital-structure-design.md   ← DEAL SPINE
   ...
+  22.5_pmi-integration.md            ← DEAL SPINE
   23_negotiation-strategy.md
+  23.5_ma-deal-structuring.md        ← DEAL SPINE
   SYNTHESIS_memo.html  ← final deliverable
 ```
 
@@ -304,6 +323,7 @@ User may explicitly override a halt gate with `--continue-past-gate <N>` argumen
 - **100% availability** → crediting full intended demand as revenue. 7-10% baseline OOS is lost at the shelf; repeat-OOS forfeits the future basket. Apply the haircut (benchmark A).
 - **Freight = rate × tons** → real billing is per truck-trip; carriers over-supply small trucks. Annualized-average freight also hides the peak (Tết = 16% volume / 30 days, demand 2×). Model truck-trips + peak separately (16.8).
 - **Flat margin across SKUs** → ignores DPP; the slow-mover tail is often net-loss after cost-to-serve AND starves fast-movers of shelf/availability. Rank by DPP (16.7).
+- **Overpay / financing / asserted-rate fiction (DEAL SPINE)** → honest costs but price > standalone+controllable-synergy (16.6/5c checks PRICE, not just the operation); modeling earnings but never Sources&Uses / bear-DSCR / IRR-vs-WACC (17.5/5d); "discount at 10%" with no WACC build (benchmark it, deal-benchmarks G).
 
 ---
 

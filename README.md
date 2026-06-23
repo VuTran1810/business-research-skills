@@ -1,6 +1,6 @@
 # Business Research Skills
 
-A 23-skill analytic suite + orchestrator (`/business-research`) for Claude Code. Turns any complex business question — M&A target, market entry, new venture, carve-out, turnaround, GTM, pricing reset — into an IC-grade HTML memo with verdict, kill-shot conditions, and joint-probability check.
+A 28-skill analytic suite + orchestrator (`/business-research`) for Claude Code. Turns any complex business question — M&A target, market entry, new venture, carve-out, turnaround, GTM, pricing reset — into an IC-grade HTML memo with verdict, kill-shot conditions, and joint-probability check. Includes a 5-skill **DEAL SPINE** (valuation · due-diligence · capital-structure · PMI · deal-structuring) that activates for M&A / deal-eval / carve-out / recap.
 
 Built 2026-06-06 to compress the McKinsey/BCG/Bain-style problem-solving stack into a single, reproducible loop. Stress-tested on a real Saigon Co.op logistics carve-out engagement.
 
@@ -8,7 +8,7 @@ Built 2026-06-06 to compress the McKinsey/BCG/Bain-style problem-solving stack i
 
 ## What you get
 
-**1 orchestrator + 23 analytic skills**, organized in 7 phases with hard halt gates.
+**1 orchestrator + 28 analytic skills**, organized in 7 phases with hard halt gates. The 5 DEAL SPINE skills (★) activate only for M&A / deal-eval / carve-out / recap requests.
 
 | Phase | Skills | Purpose |
 |-------|--------|---------|
@@ -16,11 +16,13 @@ Built 2026-06-06 to compress the McKinsey/BCG/Bain-style problem-solving stack i
 | 2 — Landscape | `market-mapping`, `value-chain`, `market-sizing`, `opportunity-mapping`, `competitive-intelligence` | Where value pools sit |
 | 3 — Decision | `systems-thinking`, `decision-analysis`, `option-generation` | Force structured choice under uncertainty |
 | 4 — Customer-Economics | `customer-segmentation`, `profit-pool-analysis`, `value-based-pricing` | Who pays, why, how much |
-| 5 — Operate-Risk | `operating-model-design`, `risk-management`, `financial-modeling` | Can we build/run it |
+| 5 — Operate-Risk | `operating-model-design`, `risk-management`, `financial-modeling`, ★`valuation-engine`, ★`due-diligence-framework`, ★`capital-structure-design` | Can we build/run it · what's it worth · how's it funded |
 | 6 — Positioning-GTM | `go-to-market`, `value-proposition`, `category-design` | How it reaches market |
-| 7 — Execute-Align | `stakeholder-alignment`, `execution-monitoring`, `negotiation-strategy` | Will it actually happen |
+| 7 — Execute-Align | `stakeholder-alignment`, `execution-monitoring`, `negotiation-strategy`, ★`pmi-integration`, ★`ma-deal-structuring` | Will it actually happen · integrate · structure terms |
 
-**Orchestrator** (`business-research`) chains all 23 in sequence, enforces halt gates, synthesizes an IC-grade HTML memo with:
+**DEAL SPINE (★)** answers what the generic loop never asked: *what's it worth* (`valuation-engine` — DCF + comps + anti-overpay ceiling), *are the books real* (`due-diligence-framework` — 5-lens DD → price/terms/walk-away), *how is it funded + what does equity earn* (`capital-structure-design` — Sources&Uses + WACC + cap-table + DSCR + IRR), *will integration capture the synergy* (`pmi-integration` — IMO + 100-day), *what terms* (`ma-deal-structuring` — structure + reps/escrow/earn-out/CP). Adds two halt gates: 5c anti-overpay, 5d financing-reality. Benchmarked against `deal-benchmarks.md`.
+
+**Orchestrator** (`business-research`) chains the steps in sequence, enforces halt gates, synthesizes an IC-grade HTML memo with:
 - GO / PIVOT / DEFER / NO-GO verdict
 - 3 kill-shot conditions (what would flip the verdict)
 - Joint probability of all GO conditions holding, adjusted for correlation
@@ -31,7 +33,7 @@ Built 2026-06-06 to compress the McKinsey/BCG/Bain-style problem-solving stack i
 
 ## Install
 
-### Option A — install all 24 skills globally
+### Option A — install all 29 skills globally
 
 ```bash
 git clone https://github.com/VuTran1810/business-research-skills.git
@@ -49,7 +51,7 @@ cp -r skills/problem-framing ~/.claude/skills/
 # ...etc
 ```
 
-Note: the orchestrator depends on all 23 analytic skills being present. Partial installs will halt at the first missing skill.
+Note: the orchestrator depends on the core analytic skills being present (the 5 DEAL SPINE skills load only for M&A/deal requests). Partial installs will halt at the first missing required skill.
 
 ### Option C — project-scoped (per-repo)
 
